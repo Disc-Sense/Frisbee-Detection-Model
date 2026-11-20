@@ -118,6 +118,24 @@ This step requires the trained file
 `runs/detect/disc5d/weights/best.pt`. The input video is not modified; outputs
 are written to the repository root. -->
 
+## Video Sources
+
+### Train
+- game01: [SSG 2026 Film - Flo](https://www.youtube.com/watch?v=ujLLzj0dHOo&t=3002s)
+- game02: [Flo vs ElecTriCity](https://www.youtube.com/watch?v=qqRQGNGN5a0&list=PLYNH4BJleksY)
+- game04: [Flo vs baNC](https://www.youtube.com/watch?v=d3cgp4QKZM8&list=PLYNH4BJleksY&index=6)
+- game05: [UF vs Rutgers - Ninals Bracket Lobster Pot 2026](https://www.youtube.com/watch?v=2gHrX93BT5k&list=PLOF1NULnfiRg&index=2)
+- game08: [Flo vs Cash Crop 2](https://www.youtube.com/watch?v=F4g-Dvc2gfo&list=PLYNH4BJleksY&index=2)
+- game09: [Belgium vs. United States | 2023 U-24 World Championships | Open Final](https://www.youtube.com/watch?v=N14KS5sAjbw&list=PL_wRoF5dorE_Wnl1rzfO7LyEwhMnW6Mrh&index=14)
+
+### Validation
+- game07: [Ultimate 2010 Nationals - Carelton vs Florida FULL](https://www.youtube.com/watch?v=F1T19rW7N0g&list=PL_wRoF5dorE_Wnl1rzfO7LyEwhMnW6Mrh&index=8)
+- game10: [Flo vs Heat Stroke](https://www.youtube.com/watch?v=ncbBcDlAfzg&list=PLYNH4BJleksY&index=3)
+
+### Test
+- game03: [Flo vs Hydra](https://www.youtube.com/watch?v=ZfOVFJpyndk&list=PLYNH4BJleksY&index=5)
+- game06: [Australia vs. United States | Open Quarterfinal | 2023 World Under-24 Ultimate Championships](https://www.youtube.com/watch?v=U5w887q0GxE&list=PL_wRoF5dorE_Wnl1rzfO7LyEwhMnW6Mrh&index=3)
+
 ## Git Ignore
 
 To keep the repository clean and prevent tracking large generated files, make sure your `.gitignore` includes:

@@ -4,7 +4,7 @@ import os
 
 # Configuration
 directory = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Renaming Folder") #Change this to your target directory
-prefix = "validation_game10" # Change this to your desired prefix
+prefix = "test_inlab" # Change this to your desired prefix
 start_number = 1 # Change this to the first number to use (1 is lowest)
 
 if start_number < 1:
