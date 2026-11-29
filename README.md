@@ -127,6 +127,7 @@ are written to the repository root. -->
 - game05: [UF vs Rutgers - Ninals Bracket Lobster Pot 2026](https://www.youtube.com/watch?v=2gHrX93BT5k&list=PLOF1NULnfiRg&index=2)
 - game08: [Flo vs Cash Crop 2](https://www.youtube.com/watch?v=F4g-Dvc2gfo&list=PLYNH4BJleksY&index=2)
 - game09: [Belgium vs. United States | 2023 U-24 World Championships | Open Final](https://www.youtube.com/watch?v=N14KS5sAjbw&list=PL_wRoF5dorE_Wnl1rzfO7LyEwhMnW6Mrh&index=14)
+- game11: [Georgia Final Regionals 2026](https://www.youtube.com/watch?v=Mvk_1WREjfQ)
 
 ### Validation
 - game07: [Ultimate 2010 Nationals - Carelton vs Florida FULL](https://www.youtube.com/watch?v=F1T19rW7N0g&list=PL_wRoF5dorE_Wnl1rzfO7LyEwhMnW6Mrh&index=8)
