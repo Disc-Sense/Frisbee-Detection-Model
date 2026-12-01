@@ -70,8 +70,15 @@ python train.py test
 
 ### Visualize testing
 
+On the test images:
+
 ```powershell
 python predict_images.py
+```
+
+On a clip:
+```powershell
+yolo predict model="runs/detect/disc5d/weights/best.pt" source="footage/game_clip.mp4" imgsz=640 conf=0.52 save=True project="runs/predict" name="demo"
 ```
 
 <!-- The first two scripts have no parameters; the third requires a video path.

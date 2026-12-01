@@ -23,9 +23,33 @@ print("Using device:", device)
 
 if args.action == "train":
     model = YOLO("yolo11n.pt")  # Downloads pretrained weights on first use.
-    model.train(data="data.yaml", imgsz=640, epochs=args.epochs,
-                batch=args.batch, workers=0, device=device,
-                project=str(Path("runs/detect").resolve()), name="disc5d", exist_ok=True)
+    model.train(
+        data="data.yaml",
+        imgsz=640,
+        epochs=args.epochs,
+        batch=args.batch,
+        patience=25,
+        workers=0,
+        device=device,
+
+        # Augmentation
+        mosaic=0.0,
+        scale=0.15,
+        translate=0.05,
+        hsv_h=0.015,
+        hsv_s=0.4,
+        hsv_v=0.3,
+        fliplr=0.5,
+
+        # Reproducibility
+        seed=0,
+        deterministic=True,
+
+        # Output
+        project=str(Path("runs/detect").resolve()),
+        name="disc6_low_aug",
+        exist_ok=False
+    )
 else:
     weights = Path("runs/detect/disc5d/weights/best.pt")
     if not weights.exists():
